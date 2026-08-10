@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สรุปการเรียนและข้อสอบกลางภาค - รายวิชาการอ่านภาษาอังกฤษเพื่อความเข้าใจ ม.4</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Prompt & Sarabun -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'Sarabun', 'sans-serif'],
+                        serif: ['Sarabun', 'serif'],
+                    },
+                    colors: {
+                        tun: {
+                            blue: '#1e3a8a',
+                            lightBlue: '#3b82f6',
+                            gold: '#d97706',
+                            rose: '#e11d48',
+                            dark: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Prompt', 'Sarabun', sans-serif;
+            background-color: #f8fafc;
+        }
+        .gradient-header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #1d4ed8 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+        }
+        @media print {
+            .no-print { display: none !important; }
+            .print-only { display: block !important; }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased bg-slate-50 min-h-screen flex flex-col">
+
+    <!-- Header Banner -->
+    <header class="gradient-header text-white shadow-lg relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
+            <i class="fa-solid fa-graduation-cap text-[220px]"></i>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-medium text-amber-200 mb-2">
+                        <i class="fa-solid fa-school"></i> โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า นครราชสีมา
+                    </div>
+                    <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">รายวิชาการอ่านภาษาอังกฤษเพื่อความเข้าใจ</h1>
+                    <p class="text-blue-100 text-sm sm:text-base mt-1">
+                        ระดับชั้นมัธยมศึกษาปีที่ 4 | ครูผู้สอน: <span class="font-semibold text-amber-300">นางสาวภิญญาพัชญ์ คบด่านกลาง</span> (ตำแหน่ง ครู)
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md p-2 rounded-xl border border-white/20">
+                    <button id="navSummaryBtn" onclick="switchTab('summary')" class="px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 bg-white text-tun-blue shadow">
+                        <i class="fa-solid fa-book-open mr-1.5"></i> สรุปบทเรียน
+                    </button>
+                    <button id="navExamBtn" onclick="switchTab('exam')" class="px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 hover:bg-white/20 text-white">
+                        <i class="fa-solid fa-pen-to-square mr-1.5"></i> ข้อสอบกลางภาค
+                    </button>
+                    <button id="navTeacherBtn" onclick="openTeacherModal()" class="px-3 py-2 rounded-lg text-sm font-semibold transition-all duration-200 hover:bg-white/20 text-amber-300">
+                        <i class="fa-solid fa-user-check"></i> ครู
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- TAB 1: LESSON SUMMARY -->
+        <section id="summaryTab" class="space-y-8">
+            <!-- Summary Intro Banner -->
+            <div class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-2xl p-6 sm:p-8 card-shadow">
+                <div class="max-w-3xl">
+                    <h2 class="text-2xl font-bold mb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-lightbulb text-amber-400"></i> สรุปเทคนิคการอ่านภาษาอังกฤษเพื่อความเข้าใจ (Reading Comprehension)
+                    </h2>
+                    <p class="text-blue-100 text-sm sm:text-base leading-relaxed">
+                        คู่มือสรุปบทเรียนกระชับ เข้าใจง่าย พร้อมตัวอย่างและเทคนิคตัดช้อยส์ สำหรับนักเรียน ม.4 ในการเตรียมตัวสอบกลางภาค 
+                        ประกอบด้วย 3 เรื่องหลัก: Topic, Main Idea & Supporting Detail, Reading for Detail & Reference, และ Context Clues
+                    </p>
+                </div>
+            </div>
+
+            <!-- TOPIC 1 SUMMARY -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-blue-100 text-tun-blue flex items-center justify-center font-bold text-lg">
+                        1
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800">Topic, Main Idea & Supporting Detail (หัวเรื่อง, ใจความสำคัญ และรายละเอียดสนับสนุน)</h3>
+                        <p class="text-xs text-slate-500">การหาชื่อเรื่อง, การสรุปสาระสำคัญ และการระบุข้อมูลขยายความของข้อความ</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-blue-50/60 p-4 rounded-xl border border-blue-100">
+                        <h4 class="font-bold text-tun-blue mb-2 flex items-center gap-2 text-sm">
+                            <i class="fa-solid fa-bookmark"></i> 1. Topic (หัวเรื่อง)
+                        </h4>
+                        <ul class="text-xs text-slate-700 space-y-2 list-disc list-inside">
+                            <li>คือ <strong>"เรื่องนี้เกี่ยวกับอะไร"</strong> มักเป็นคำนาม (Noun) หรือวลีสั้นๆ (Noun Phrase)</li>
+                            <li>ไม่มีคำกริยาแท้ ไม่เป็นประโยคสมบูรณ์</li>
+                            <li><strong>สูตรสังเกต:</strong> หาคำที่ปรากฏซ้ำบ่อยที่สุด (Repeated Words) หรือคำสรรพนามที่แทนคำนั้น</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-amber-50/60 p-4 rounded-xl border border-amber-100">
+                        <h4 class="font-bold text-amber-900 mb-2 flex items-center gap-2 text-sm">
+                            <i class="fa-solid fa-star"></i> 2. Main Idea (ใจความสำคัญ)
+                        </h4>
+                        <ul class="text-xs text-slate-700 space-y-2 list-disc list-inside">
+                            <li>คือ <strong>"ผู้เขียนต้องการพูดประเด็นหลักอะไรเกี่ยวกับ Topic"</strong></li>
+                            <li>มักเป็น <strong>ประโยคสมบูรณ์ (Complete Sentence)</strong> มีประธานและกริยา</li>
+                            <li>มักจะปรากฏที่ <strong>ประโยคแรก</strong> หรือ <strong>ประโยคสุดท้าย</strong> ของย่อหน้า</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-indigo-50/60 p-4 rounded-xl border border-indigo-100">
+                        <h4 class="font-bold text-indigo-900 mb-2 flex items-center gap-2 text-sm">
+                            <i class="fa-solid fa-list-check"></i> 3. Supporting Detail (รายละเอียดสนับสนุน)
+                        </h4>
+                        <ul class="text-xs text-slate-700 space-y-2 list-disc list-inside">
+                            <li>คือ <strong>"ประโยคหรือข้อมูลขยายความ Main Idea"</strong></li>
+                            <li>ช่วยสนับสนุน ขยายความ ให้เหตุผล ยกตัวอย่าง (e.g., for example, such as) หรือให้สถิติ/ข้อเท็จจริง</li>
+                            <li>ช่วยเพิ่มน้ำหนักและความน่าเชื่อถือให้ Main Idea</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 3 Examples for Topic 1 -->
+                <div class="space-y-4 pt-2">
+                    <h4 class="font-bold text-slate-800 text-sm uppercase tracking-wider text-slate-500">
+                        <i class="fa-solid fa-list-check text-tun-blue"></i> ตัวอย่างประกอบที่ 1 - 3 (Topic, Main Idea & Supporting Detail)
+                    </h4>
+                    
+                    <!-- Ex 1.1 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 mb-2">ตัวอย่างที่ 1.1</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Regular physical exercise improves cardiovascular health, boosts immune system efficiency, and enhances mood by releasing endorphins. Therefore, staying active is essential for maintaining a healthy life."
+                        </p>
+                        <div class="grid sm:grid-cols-3 gap-2 text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <div><strong class="text-blue-700">Topic:</strong> Benefits of exercise</div>
+                            <div><strong class="text-amber-700">Main Idea:</strong> Staying active is essential for maintaining a healthy life.</div>
+                            <div><strong class="text-indigo-700">Supporting Details:</strong> Improves cardiovascular health, boosts immune system, releases endorphins.</div>
+                        </div>
+                    </div>
+
+                    <!-- Ex 1.2 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 mb-2">ตัวอย่างที่ 1.2</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Online learning offers great flexibility for students to study at their own pace. It saves commuting time and allows access to materials anytime. However, it requires strong self-discipline."
+                        </p>
+                        <div class="grid sm:grid-cols-3 gap-2 text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <div><strong class="text-blue-700">Topic:</strong> Online learning</div>
+                            <div><strong class="text-amber-700">Main Idea:</strong> Online learning offers flexibility but requires strong self-discipline.</div>
+                            <div><strong class="text-indigo-700">Supporting Details:</strong> Saves commuting time, allows 24/7 access to materials.</div>
+                        </div>
+                    </div>
+
+                    <!-- Ex 1.3 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 mb-2">ตัวอย่างที่ 1.3</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Plastic pollution is devastating marine wildlife. Turtles mistake plastic bags for jellyfish, and fish ingest toxic microplastics. Without immediate global action, oceans will contain more plastic than fish by 2050."
+                        </p>
+                        <div class="grid sm:grid-cols-3 gap-2 text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <div><strong class="text-blue-700">Topic:</strong> Plastic pollution in oceans</div>
+                            <div><strong class="text-amber-700">Main Idea:</strong> Plastic pollution severely threatens marine life and needs global action.</div>
+                            <div><strong class="text-indigo-700">Supporting Details:</strong> Turtles mistaking bags for jellyfish; fish ingesting microplastics.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 2 SUMMARY -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg">
+                        2
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800">Reading for Detail & Reference (การอ่านจับรายละเอียดและการอ้างอิง)</h3>
+                        <p class="text-xs text-slate-500">การค้นหาข้อมูลเฉพาะและการระบุว่าสรรพนามอ้างอิงถึงคำใด</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-emerald-50/60 p-5 rounded-xl border border-emerald-100">
+                        <h4 class="font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass"></i> 1. Scanning for Detail (อ่านหาข้อมูลเฉพาะ)
+                        </h4>
+                        <ul class="text-sm text-slate-700 space-y-2 list-disc list-inside">
+                            <li>กวาดสายตาหาคำกุญแจ (Key Words) เช่น ตัวเลข, วันที่, ชื่อคน/สถานที่ (ขึ้นต้นด้วยตัวพิมพ์ใหญ่)</li>
+                            <li>โจทย์มักใช้คำถาม: Who, What, Where, When, Why, How หรือ "Which of the following is TRUE/NOT TRUE?"</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-teal-50/60 p-5 rounded-xl border border-teal-100">
+                        <h4 class="font-bold text-teal-900 mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-link"></i> 2. Pronoun Reference (คำอ้างอิง)
+                        </h4>
+                        <ul class="text-sm text-slate-700 space-y-2 list-disc list-inside">
+                            <li>ค้นหาว่า Pronoun (เช่น <em>he, she, it, they, this, these, which</em>) หมายถึงคำนามตัวใด</li>
+                            <li><strong>หลักการ:</strong> ย้อนกลับไปอ่านประโยคข้างหน้า 1-2 ประโยค ดูพจน์ (เอกพจน์/พหูพจน์) และเพศให้สอดคล้องกัน</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 3 Examples for Topic 2 -->
+                <div class="space-y-4 pt-2">
+                    <h4 class="font-bold text-slate-800 text-sm uppercase tracking-wider text-slate-500">
+                        <i class="fa-solid fa-list-check text-emerald-700"></i> ตัวอย่างประกอบที่ 1 - 3 (Detail & Reference)
+                    </h4>
+
+                    <!-- Ex 2.1 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 mb-2">ตัวอย่างที่ 2.1 (Pronoun Reference)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Dr. Smith warned the team members about the impending storm. He advised <u>them</u> to secure all delicate laboratory equipment."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-emerald-800">คำถาม:</strong> The word "<u>them</u>" refers to...? <br>
+                            <strong class="text-slate-800">คำตอบ:</strong> "the team members" (เนื่องจากเป็นพหูพจน์ และเป็นกรรมของประโยค)
+                        </div>
+                    </div>
+
+                    <!-- Ex 2.2 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 mb-2">ตัวอย่างที่ 2.2 (Scanning for Detail)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "The Eiffel Tower in Paris was completed in 1889 for the World's Fair. It stands 330 meters tall and was designed by Gustave Eiffel."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-emerald-800">คำถาม:</strong> In what year was the Eiffel Tower finished? <br>
+                            <strong class="text-slate-800">คำตอบ:</strong> In 1889 (กวาดสายตาหาตัวเลขปี ค.ศ.)
+                        </div>
+                    </div>
+
+                    <!-- Ex 2.3 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 mb-2">ตัวอย่างที่ 2.3 (Demonstrative Reference)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Heavy rain caused severe flooding across the region. <u>This disaster</u> destroyed hundreds of homes and paralyzed local traffic."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-emerald-800">คำถาม:</strong> The phrase "<u>This disaster</u>" refers to...? <br>
+                            <strong class="text-slate-800">คำตอบ:</strong> "severe flooding caused by heavy rain" (ภัยพิบัติอุทกภัยจากฝนตกหนัก)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOPIC 3 SUMMARY -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+                <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center font-bold text-lg">
+                        3
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800">Context Clues (บริบทช่วยเดาความหมาย)</h3>
+                        <p class="text-xs text-slate-500">การเดาความหมายคำศัพท์ที่ไม่คุ้นเคยจากคำแวดล้อม</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <span class="font-bold text-purple-900 block mb-1">1. Definition / Restatement</span>
+                        <p class="text-xs text-slate-600">มีคำให้นิยาม เช่น <em>is, means, is defined as, referred to as, or, i.e.</em></p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <span class="font-bold text-purple-900 block mb-1">2. Synonym (คำเหมือน)</span>
+                        <p class="text-xs text-slate-600">ใช้คำความหมายคล้ายกัน โดยสังเกตคำเชื่อม เช่น <em>and, also, as well as, like</em></p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <span class="font-bold text-purple-900 block mb-1">3. Antonym / Contrast</span>
+                        <p class="text-xs text-slate-600">ความหมายตรงข้าม โดยสังเกตคำตรงข้าม เช่น <em>but, however, in contrast, unlike, although</em></p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100">
+                        <span class="font-bold text-purple-900 block mb-1">4. Example Clues</span>
+                        <p class="text-xs text-slate-600">บอกยกตัวอย่าง เช่น <em>for example, such as, for instance, e.g., including</em></p>
+                    </div>
+                </div>
+
+                <!-- 3 Examples for Topic 3 -->
+                <div class="space-y-4 pt-2">
+                    <h4 class="font-bold text-slate-800 text-sm uppercase tracking-wider text-slate-500">
+                        <i class="fa-solid fa-list-check text-purple-700"></i> ตัวอย่างประกอบที่ 1 - 3 (Context Clues)
+                    </h4>
+
+                    <!-- Ex 3.1 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-100 text-purple-800 mb-2">ตัวอย่างที่ 3.1 (Contrast Clue)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Unlike his <u>garrulous</u> sister who talks nonstop, Mark is extremely quiet and reserved."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-purple-800">การวิเคราะห์:</strong> คำว่า "Unlike" (ไม่เหมือนกับ) แสดงความขัดแย้งกับ Mark ที่เป็นคน "quiet" (เงียบ) <br>
+                            <strong class="text-slate-800">ความหมายของ garrulous:</strong> Talkative / พูดมาก, ช่างคุย
+                        </div>
+                    </div>
+
+                    <!-- Ex 3.2 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-100 text-purple-800 mb-2">ตัวอย่างที่ 3.2 (Example Clue)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "Nutritious <u>legumes</u>, such as lentils, chickpeas, and black beans, are rich in plant-based protein."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-purple-800">การวิเคราะห์:</strong> สังเกตวลี "such as" ตามด้วย lentils, chickpeas, black beans (ถั่วชนิดต่างๆ) <br>
+                            <strong class="text-slate-800">ความหมายของ legumes:</strong> Beans / พืชตระกูลถั่ว
+                        </div>
+                    </div>
+
+                    <!-- Ex 3.3 -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-100 text-purple-800 mb-2">ตัวอย่างที่ 3.3 (Definition Clue)</span>
+                        <p class="italic text-slate-700 mb-2 font-serif">
+                            "An <u>archaeologist</u>, a scientist who studies human history by excavating ancient sites, found Roman coins."
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-100">
+                            <strong class="text-purple-800">การวิเคราะห์:</strong> คำอธิบายขยายความขนาบข้ามเครื่องหมาย Comma (, ...) สรุปชัดเจน <br>
+                            <strong class="text-slate-800">ความหมายของ archaeologist:</strong> นักโบราณคดี
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Start Exam CTA Button -->
+            <div class="text-center py-6 bg-gradient-to-r from-amber-500 to-orange-600 rounded-2xl text-white shadow-lg p-6">
+                <h3 class="text-xl font-bold mb-2">พร้อมทดสอบความรู้กลางภาคแล้วหรือยัง?</h3>
+                <p class="text-amber-100 text-sm mb-4">ข้อสอบแบบปรนัย 40 ข้อ (จำกัดการทำ 1 ครั้ง สามารถแคปหน้าจอผลคะแนนส่งครูได้)</p>
+                <button onclick="switchTab('exam')" class="px-8 py-3 bg-white text-orange-600 font-bold rounded-xl shadow-md hover:bg-slate-100 transition duration-200 text-base">
+                    <i class="fa-solid fa-pen-nib mr-2"></i> เข้าสู่แบบทดสอบกลางภาค (40 ข้อ)
+                </button>
+            </div>
+        </section>
+
+        <!-- TAB 2: MIDTERM EXAM -->
+        <section id="examTab" class="hidden space-y-6">
+            
+            <!-- Student Information Form Card -->
+            <div id="studentInfoCard" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 card-shadow">
+                <div class="border-b border-slate-100 pb-4 mb-6">
+                    <h2 class="text-xl font-bold text-tun-blue flex items-center gap-2">
+                        <i class="fa-solid fa-id-card text-amber-500"></i> ข้อมูลผู้เข้าสอบ (Student Information)
+                    </h2>
+                    <p class="text-xs text-slate-500">กรุณากรอกข้อมูลให้ครบถ้วนก่อนเริ่มทำข้อสอบ</p>
+                </div>
+
+                <form id="studentForm" onsubmit="startExam(event)" class="grid sm:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">ชื่อ - นามสกุล <span class="text-red-500">*</span></label>
+                        <input type="text" id="stdName" required placeholder="นายสมชาย ใจดี" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">ชั้นมัธยมศึกษาปีที่ 4 <span class="text-red-500">*</span></label>
+                        <select id="stdClass" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none bg-white">
+                            <option value="">-- เลือกห้องเรียน --</option>
+                            <option value="ม.4/1">ม.4/1</option>
+                            <option value="ม.4/2">ม.4/2</option>
+                            <option value="ม.4/3">ม.4/3</option>
+                            <option value="ม.4/4">ม.4/4</option>
+                            <option value="ม.4/5">ม.4/5</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">เลขที่ <span class="text-red-500">*</span></label>
+                        <input type="number" id="stdNo" min="1" max="50" required placeholder="1" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                    </div>
+                    <div class="sm:col-span-3 pt-2">
+                        <button type="submit" class="w-full sm:w-auto px-8 py-3 bg-tun-blue hover:bg-blue-800 text-white font-bold rounded-xl shadow-md transition duration-200 text-sm">
+                            <i class="fa-solid fa-play mr-2"></i> ยืนยันข้อมูลและเริ่มทำข้อสอบ
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Exam Container (Hidden until student form is submitted) -->
+            <div id="examContainer" class="hidden space-y-6">
+                <!-- Exam Header Bar -->
+                <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-6 card-shadow flex flex-col md:flex-row justify-between items-start md:items-center gap-4 sticky top-4 z-30">
+                    <div>
+                        <div class="text-xs text-slate-400 font-medium">ผู้เข้าสอบ: <span id="displayStdInfo" class="text-amber-400 font-bold"></span></div>
+                        <h3 class="text-lg font-bold">ข้อสอบกลางภาค วิชาการอ่านภาษาอังกฤษเพื่อความเข้าใจ (40 ข้อ)</h3>
+                    </div>
+                    <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
+                        <div class="text-right">
+                            <div class="text-xs text-slate-400">ตอบแล้ว</div>
+                            <div class="text-sm font-bold text-emerald-400"><span id="answeredCount">0</span> / 40 ข้อ</div>
+                        </div>
+                        <button onclick="confirmSubmitExam()" class="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold rounded-xl transition shadow">
+                            <i class="fa-solid fa-paper-plane mr-1"></i> ส่งข้อสอบ
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Topic Progress Indicators -->
+                <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                    <div class="bg-blue-50 p-2.5 rounded-xl border border-blue-200">
+                        <div class="font-bold text-tun-blue">เรื่องที่ 1: Topic, Main Idea & Supporting Detail</div>
+                        <div class="text-slate-500 text-[11px]">ข้อ 1 - 12 (12 ข้อ)</div>
+                    </div>
+                    <div class="bg-emerald-50 p-2.5 rounded-xl border border-emerald-200">
+                        <div class="font-bold text-emerald-800">เรื่องที่ 2: Detail & Reference</div>
+                        <div class="text-slate-500 text-[11px]">ข้อ 13 - 25 (13 ข้อ)</div>
+                    </div>
+                    <div class="bg-purple-50 p-2.5 rounded-xl border border-purple-200">
+                        <div class="font-bold text-purple-800">เรื่องที่ 3: Context Clues</div>
+                        <div class="text-slate-500 text-[11px]">ข้อ 26 - 40 (15 ข้อ)</div>
+                    </div>
+                </div>
+
+                <!-- Question List Holder -->
+                <div id="questionsList" class="space-y-6">
+                    <!-- Dynamic Questions Injection -->
+                </div>
+
+                <!-- Bottom Submit Button -->
+                <div class="text-center py-6">
+                    <button onclick="confirmSubmitExam()" class="px-10 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base rounded-xl shadow-lg transition">
+                        <i class="fa-solid fa-check-circle mr-2"></i> ส่งข้อสอบและประมวลผลคะแนน
+                    </button>
+                </div>
+            </div>
+
+            <!-- Score Result Card (Shown after Submission) -->
+            <div id="scoreResultCard" class="hidden space-y-6">
+                <div class="bg-white rounded-2xl p-6 sm:p-10 border-2 border-tun-blue card-shadow max-w-3xl mx-auto relative overflow-hidden" id="printableCertificate">
+                    <!-- School Seal / Branding Header -->
+                    <div class="text-center border-b-2 border-slate-100 pb-6 mb-6">
+                        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 text-tun-blue mb-3 text-2xl font-bold">
+                            <i class="fa-solid fa-award text-tun-blue"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-tun-blue">ใบบันทึกผลคะแนนการสอบกลางภาค</h2>
+                        <p class="text-slate-600 text-sm font-medium">รายวิชาการอ่านภาษาอังกฤษเพื่อความเข้าใจ ชั้นมัธยมศึกษาปีที่ 4</p>
+                        <p class="text-xs text-slate-400 mt-1">โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า นครราชสีมา | ครูผู้สอน: นางสาวภิญญาพัชญ์ คบด่านกลาง</p>
+                    </div>
+
+                    <!-- Student Profile Box -->
+                    <div class="bg-slate-50 rounded-xl p-4 mb-6 grid grid-cols-2 sm:grid-cols-3 gap-4 text-sm border border-slate-200">
+                        <div>
+                            <span class="text-xs text-slate-500 block">ชื่อ-นามสกุล</span>
+                            <span id="resName" class="font-bold text-slate-800"></span>
+                        </div>
+                        <div>
+                            <span class="text-xs text-slate-500 block">ระดับชั้น</span>
+                            <span id="resClass" class="font-bold text-slate-800"></span>
+                        </div>
+                        <div>
+                            <span class="text-xs text-slate-500 block">เลขที่</span>
+                            <span id="resNo" class="font-bold text-slate-800"></span>
+                        </div>
+                        <div class="col-span-2 sm:col-span-3 text-xs text-slate-500 border-t border-slate-200 pt-2 flex justify-between">
+                            <span>เวลาบันทึกผล: <strong id="resTime" class="text-slate-700"></strong></span>
+                            <span>รหัสอ้างอิง: <strong id="resToken" class="text-slate-700 font-mono"></strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Main Score Highlight -->
+                    <div class="text-center py-6 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl border border-blue-100 mb-6">
+                        <div class="text-xs font-semibold uppercase text-tun-blue tracking-wider mb-1">คะแนนรวมที่ได้</div>
+                        <div class="text-5xl font-black text-tun-blue mb-2">
+                            <span id="resTotalScore">0</span> <span class="text-2xl text-slate-400 font-normal">/ 40</span>
+                        </div>
+                        <div id="resBadge" class="inline-block px-4 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
+                            ผ่านเกณฑ์การประเมิน
+                        </div>
+                    </div>
+
+                    <!-- Breakdown by Topic -->
+                    <div class="space-y-3 mb-6 text-sm">
+                        <h4 class="font-bold text-slate-800 text-xs uppercase tracking-wider text-slate-500">
+                            รายละเอียดคะแนนแต่ละเรื่อง
+                        </h4>
+
+                        <div class="flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200">
+                            <span class="text-slate-700 font-medium">เรื่องที่ 1: Topic, Main Idea & Supporting Detail (12 ข้อ)</span>
+                            <span id="resTopic1" class="font-bold text-tun-blue">0 / 12</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200">
+                            <span class="text-slate-700 font-medium">เรื่องที่ 2: Detail and Reference (13 ข้อ)</span>
+                            <span id="resTopic2" class="font-bold text-emerald-700">0 / 13</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200">
+                            <span class="text-slate-700 font-medium">เรื่องที่ 3: Context Clues (15 ข้อ)</span>
+                            <span id="resTopic3" class="font-bold text-purple-700">0 / 15</span>
+                        </div>
+                    </div>
+
+                    <!-- Instructions for Capture -->
+                    <div class="p-4 bg-amber-50 rounded-xl border border-amber-200 text-xs text-amber-900 flex items-start gap-3">
+                        <i class="fa-solid fa-camera text-amber-600 text-lg mt-0.5"></i>
+                        <div>
+                            <strong>ขั้นตอนการส่งงาน:</strong> ให้นักเรียนถ่ายภาพหน้าจอ (Capture/Screenshot) การ์ดสรุปคะแนนนี้ เพื่อส่งในช่องทางที่ นางสาวภิญญาพัชญ์ คบด่านกลาง กำหนด
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <button onclick="window.print()" class="px-6 py-2.5 bg-slate-800 hover:bg-slate-900 text-white font-medium rounded-xl text-sm transition">
+                        <i class="fa-solid fa-print mr-2"></i> พิมพ์ / บันทึกเป็น PDF
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- TEACHER MODAL WITH PASSCODE 198020 -->
+    <div id="teacherModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 card-shadow space-y-6 relative max-h-[90vh] flex flex-col">
+            
+            <button onclick="closeTeacherModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 p-2">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <!-- Passcode Form (If not authenticated) -->
+            <div id="teacherAuthForm" class="space-y-4">
+                <div class="text-center">
+                    <div class="w-12 h-12 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center mx-auto mb-2 text-xl font-bold">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800">เข้าสู่ระบบสำหรับครูผู้สอน</h3>
+                    <p class="text-xs text-slate-500">กรุณากรอกรหัสผ่านเพื่อดูเฉลยข้อสอบและจัดการระบบ</p>
+                </div>
+
+                <form onsubmit="verifyTeacherCode(event)" class="space-y-3 max-w-xs mx-auto">
+                    <div>
+                        <input type="password" id="teacherCodeInput" placeholder="กรอกรหัสผ่าน 6 หลัก" class="w-full text-center tracking-widest text-lg font-bold px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+                    <button type="submit" class="w-full py-2.5 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-xl text-sm transition">
+                        ยืนยันรหัสผ่าน
+                    </button>
+                </form>
+            </div>
+
+            <!-- Teacher Portal Panel (If authenticated) -->
+            <div id="teacherPanel" class="hidden space-y-4 flex-grow overflow-hidden flex flex-col">
+                <div class="border-b border-slate-100 pb-3 flex justify-between items-center">
+                    <div>
+                        <h3 class="font-bold text-slate-800 flex items-center gap-2 text-lg">
+                            <i class="fa-solid fa-key text-amber-500"></i> เฉลยข้อสอบกลางภาค 40 ข้อ
+                        </h3>
+                        <p class="text-xs text-slate-500">นางสาวภิญญาพัชญ์ คบด่านกลาง | เฉลยแบบละเอียดพร้อมเหตุผล</p>
+                    </div>
+                    <button onclick="resetExamForStudent()" class="px-3 py-1.5 bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold rounded-lg transition">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> ปลดล็อกข้อสอบให้นักเรียน
+                    </button>
+                </div>
+
+                <div id="teacherAnswerKeyContent" class="overflow-y-auto space-y-4 pr-2 flex-grow text-sm">
+                    <!-- Key Generated via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-auto bg-slate-900 text-slate-400 py-6 text-center text-xs border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>รายวิชาการอ่านภาษาอังกฤษเพื่อความเข้าใจ ชั้นมัธยมศึกษาปีที่ 4</p>
+            <p class="mt-1 text-slate-500">โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า นครราชสีมา | ครูผู้สอน: นางสาวภิญญาพัชญ์ คบด่านกลาง</p>
+        </div>
+    </footer>
+
+    <script>
+        // PASSCODE FOR TEACHER
+        const TEACHER_PASSCODE = "198020";
+        let isTeacherLoggedIn = false;
+
+        // QUESTIONS DATA (40 Questions balanced)
+        // Topic 1: 12 Questions (Q1-12)
+        // Topic 2: 13 Questions (Q13-25)
+        // Topic 3: 15 Questions (Q26-40)
+        // Balanced Keys: A=10, B=10, C=10, D=10
+        const questionsData = [
+            // --- TOPIC 1: Topic and Main Idea (Q1 - Q12) ---
+            {
+                id: 1,
+                topic: 1,
+                passage: "Smartphones have revolutionized communication worldwide. People can now send instant messages, make video calls, and access social media anytime. Additionally, mobile banking and navigation apps have made daily tasks far more convenient.",
+                question: "What is the primary topic of the paragraph?",
+                options: [
+                    "A) The impact and convenience of smartphones",
+                    "B) How to install social media applications",
+                    "C) The danger of mobile banking apps",
+                    "D) The history of cellular telecommunication"
+                ],
+                answer: "A",
+                explanation: "หัวเรื่อง (Topic) สรุปภาพรวมของข้อความ คือ ผลกระทบและความสะดวกสบายที่สมาร์ตโฟนมอบให้"
+            },
+            {
+                id: 2,
+                topic: 1,
+                passage: "Breakfast is widely considered the most important meal of the day. Eating a nutritious breakfast boosts morning energy levels, improves concentration in class, and helps regulate blood sugar throughout the day.",
+                question: "Which statement best expresses the main idea?",
+                options: [
+                    "A) Students usually skip breakfast when in a hurry.",
+                    "B) Breakfast provides key health benefits for energy and focus.",
+                    "C) Blood sugar levels fluctuate every single hour.",
+                    "D) Morning meals should only consist of fresh fruits."
+                ],
+                answer: "B",
+                explanation: "Main Idea คือประโยคสรุปใจความสำคัญที่ระบุถึงประโยชน์ของอาหารเช้าต่อพลังงานและการสมาธิ"
+            },
+            {
+                id: 3,
+                topic: 1,
+                passage: "Deforestation in tropical rainforests leads to severe biodiversity loss. When trees are cut down, native animals lose their natural habitats. Moreover, reduced forest cover accelerates global climate change.",
+                question: "What is the topic of this reading passage?",
+                options: [
+                    "A) Native animals in tropical regions",
+                    "B) The benefits of international timber trade",
+                    "C) The harmful consequences of deforestation",
+                    "D) How trees release oxygen into the air"
+                ],
+                answer: "C",
+                explanation: "Topic คือผลกระทบอันตรายของการตัดไม้ทำลายป่า (harmful consequences of deforestation)"
+            },
+            {
+                id: 4,
+                topic: 1,
+                passage: "Drinking enough water throughout the day keeps skin healthy, supports kidney function, and prevents fatigue. Health experts recommend drinking at least eight glasses daily to ensure optimal body performance.",
+                question: "What is the main idea of this paragraph?",
+                options: [
+                    "A) Kidneys are the most essential organs in the human body.",
+                    "B) Fresh juice is better than tap water for daily energy.",
+                    "C) Skin diseases are caused by lack of sleep.",
+                    "D) Adequate water intake is crucial for maintaining good health."
+                ],
+                answer: "D",
+                explanation: "Main Idea อยู่ที่การการดื่มน้ำอย่างเพียงพอเป็นสิ่งสำคัญต่อสุขภาพที่ดี"
+            },
+            {
+                id: 5,
+                topic: 1,
+                passage: "Renewable energy sources like solar and wind power are becoming increasingly popular. They produce zero greenhouse gas emissions and never run out, unlike finite fossil fuels such as coal and oil.",
+                question: "What is the central topic of the passage?",
+                options: [
+                    "A) Advantages of renewable energy sources",
+                    "B) How oil refineries extract petroleum",
+                    "C) The high cost of building solar panels",
+                    "D) The history of coal mining in Europe"
+                ],
+                answer: "A",
+                explanation: "Topic คือ ข้อดีของแหล่งพลังงานหมุนเวียน (Advantages of renewable energy sources)"
+            },
+            {
+                id: 6,
+                topic: 1,
+                passage: "Reading books regularly expands vocabulary and enhances critical thinking skills. Furthermore, it reduces stress levels and improves memory retention over time.",
+                question: "Which sentence best states the main idea?",
+                options: [
+                    "A) Vocabulary tests are required for secondary students.",
+                    "B) Regular reading offers numerous mental and cognitive benefits.",
+                    "C) Fiction books are more entertaining than non-fiction.",
+                    "D) Memory loss is a common problem among teenagers."
+                ],
+                answer: "B",
+                explanation: "Main Idea สรุปว่าการอ่านหนังสืออย่างสม่ำเสมอมอบประโยชน์ทางสมองและจิตใจมากมาย"
+            },
+            {
+                id: 7,
+                topic: 1,
+                passage: "Fast food meals often contain high amounts of sodium, saturated fats, and artificial preservatives. Consuming them frequently can lead to heart problems, high blood pressure, and weight gain.",
+                question: "What is the main topic of this passage?",
+                options: [
+                    "A) Traditional cooking recipes",
+                    "B) The growth of global fast food chains",
+                    "C) Health risks associated with fast food consumption",
+                    "D) How to order meals online quickly"
+                ],
+                answer: "C",
+                explanation: "Topic คือ ความเสี่ยงทางสุขภาพจากการรับประทานฟาสต์ฟู้ด"
+            },
+            {
+                id: 8,
+                topic: 1,
+                passage: "Sleep deprivation impairs memory concentration and weakens the immune system. Adolescents who do not get 8 hours of sleep per night often struggle with academic performance and mood swings.",
+                question: "What is the main idea of the passage?",
+                options: [
+                    "A) Secondary schools should open after 10:00 AM.",
+                    "B) Teenagers prefer playing video games at night.",
+                    "C) Immune systems can be strengthened by taking vitamins.",
+                    "D) Lack of sufficient sleep negatively impacts teenagers' health and learning."
+                ],
+                answer: "D",
+                explanation: "Main Idea ระบุชัดว่าการขาดนอนส่งผลเสียต่อสุขภาพและการเรียนของวัยรุ่น"
+            },
+            {
+                id: 9,
+                topic: 1,
+                passage: "Public libraries provide free access to thousands of books, digital resources, and quiet study spaces. They also host community workshops and literacy programs for people of all ages.",
+                question: "What is the topic of the text?",
+                options: [
+                    "A) The valuable community services of public libraries",
+                    "B) How to borrow e-books using tablet computers",
+                    "C) The expense of publishing printed books",
+                    "D) Modern architectural designs of city buildings"
+                ],
+                answer: "A",
+                explanation: "Topic คือ บทบาทและบริการที่มีคุณค่าของห้องสมุดประชาชน"
+            },
+            {
+                id: 10,
+                topic: 1,
+                passage: "Recycling paper, glass, and metals prevents waste from ending up in landfills. It also saves raw natural resources and reduces energy consumption during manufacturing.",
+                question: "What is the main idea of this passage?",
+                options: [
+                    "A) Landfills are filling up faster in urban areas.",
+                    "B) Recycling materials benefits the environment and conserves resources.",
+                    "C) Glass manufacturing requires extremely high temperatures.",
+                    "D) Paper products should be replaced entirely by plastic."
+                ],
+                answer: "B",
+                explanation: "Main Idea สรุปว่าการรีไซเคิลวัสดุช่วยปกป้องสิ่งแวดล้อมและประหยัดทรัพยากร"
+            },
+            {
+                id: 11,
+                topic: 1,
+                passage: "Learning a second language improves multitasking abilities, delays age-related cognitive decline, and creates international job opportunities. Therefore, foreign language education should be encouraged early in life.",
+                question: "What is the primary topic of the paragraph?",
+                options: [
+                    "A) The difficulty of learning grammar rules",
+                    "B) English proficiency tests around the globe",
+                    "C) Benefits of learning a second language",
+                    "D) How to travel around the world cheaply"
+                ],
+                answer: "C",
+                explanation: "Topic คือ ประโยชน์ของการเรียนภาษาที่สอง"
+            },
+            {
+                id: 12,
+                topic: 1,
+                passage: "Coral reefs support over 25 percent of all marine species, functioning as vital underwater ecosystems. However, rising ocean temperatures and pollution are causing widespread coral bleaching.",
+                question: "Which of the following best expresses the main idea?",
+                options: [
+                    "A) Ocean water is warmer in tropical regions.",
+                    "B) Scuba diving is a popular recreational activity.",
+                    "C) Coral reefs are home to many species of tropical fish.",
+                    "D) Vital coral reef ecosystems are endangered by ocean warming and pollution."
+                ],
+                answer: "D",
+                explanation: "Main Idea ครอบคลุมว่าระบบนิเวศแนวปะการังที่สำคัญกำลังตกอยู่ในอันตรายจากภาวะโลกร้อนและมลพิษ"
+            },
+
+            // --- TOPIC 2: Reading for Detail and Reference (Q13 - Q25) ---
+            {
+                id: 13,
+                topic: 2,
+                passage: "In 1969, Apollo 11 landed on the Moon, carrying astronauts Neil Armstrong and Buzz Aldrin. Armstrong became the first human to step onto the lunar surface, famously remarking, 'That's one small step for man, one giant leap for mankind.'",
+                question: "Who was the first person to step on the Moon's surface according to the text?",
+                options: [
+                    "A) Neil Armstrong",
+                    "B) Buzz Aldrin",
+                    "C) Gustave Eiffel",
+                    "D) Michael Collins"
+                ],
+                answer: "A",
+                explanation: "รายละเอียดในข้อความระบุชัดเจนว่า Neil Armstrong คือมนุษย์คนแรกที่เหยียบบนพื้นผิวดวงจันทร์"
+            },
+            {
+                id: 14,
+                topic: 2,
+                passage: "The Great Wall of China stretches over 21,000 kilometers across northern China. It was constructed over several centuries by different dynasties to protect against military invasions.",
+                question: "Why was the Great Wall of China built?",
+                options: [
+                    "A) To mark agricultural farm boundaries",
+                    "B) To defend against military invasions",
+                    "C) To attract international tourists",
+                    "D) To serve as a trade highway for merchants"
+                ],
+                answer: "B",
+                explanation: "ข้อความระบุ 'to protect against military invasions' (ป้องกันการรุกรานทางทหาร)"
+            },
+            {
+                id: 15,
+                topic: 2,
+                passage: "Sarah bought a new laptop for her college classes. <u>She</u> used it every evening to complete assignments and communicate with her group members.",
+                question: "The underlined word '<u>She</u>' refers to...",
+                options: [
+                    "A) college",
+                    "B) assignment",
+                    "C) Sarah",
+                    "D) laptop"
+                ],
+                answer: "C",
+                explanation: "สรรพนาม She อ้างอิงถึงประธานเพศหญิงประโยคก่อนหน้า คือ Sarah"
+            },
+            {
+                id: 16,
+                topic: 2,
+                passage: "Honeybees play a crucial role in pollinating crops such as apples, almonds, and blueberries. Without <u>them</u>, agricultural production of these foods would decline drastically.",
+                question: "The underlined word '<u>them</u>' refers to...",
+                options: [
+                    "A) apples",
+                    "B) almonds",
+                    "C) blueberries",
+                    "D) Honeybees"
+                ],
+                answer: "D",
+                explanation: "สรรพนาม 'them' ทำหน้าที่เป็นกรรม อ้างอิงถึงคำนามพหูพจน์ก่อนหน้า คือ 'Honeybees'"
+            },
+            {
+                id: 17,
+                topic: 2,
+                passage: "The James Webb Space Telescope was launched in December 2021. Positioned 1.5 million kilometers from Earth, it captures high-resolution infrared images of distant galaxies.",
+                question: "According to the passage, where is the James Webb Space Telescope located?",
+                options: [
+                    "A) 1.5 million kilometers from Earth",
+                    "B) On the surface of the Moon",
+                    "C) Near the International Space Station",
+                    "D) 21,000 kilometers above the atmosphere"
+                ],
+                answer: "A",
+                explanation: "กวาดสายตาหาตัวเลขระยะทาง: '1.5 million kilometers from Earth'"
+            },
+            {
+                id: 18,
+                topic: 2,
+                passage: "Scientists observed two blue whales near the coast of California. <u>They</u> measured the larger mammal at 29 meters long before it dived into deep water.",
+                question: "The word '<u>They</u>' in the passage refers to...",
+                options: [
+                    "A) blue whales",
+                    "B) Scientists",
+                    "C) coasts",
+                    "D) deep waters"
+                ],
+                answer: "B",
+                explanation: "'They' เป็นประธานของกริยา 'measured' (ผู้ทำการวัด) จึงหมายถึง 'Scientists'"
+            },
+            {
+                id: 19,
+                topic: 2,
+                passage: "Photosynthesis is the biological process by which green plants convert sunlight into chemical energy. During <u>this process</u>, plants absorb carbon dioxide and release pure oxygen.",
+                question: "The phrase '<u>this process</u>' refers to...",
+                options: [
+                    "A) chemical energy",
+                    "B) pure oxygen",
+                    "C) Photosynthesis",
+                    "D) sunlight absorption"
+                ],
+                answer: "C",
+                explanation: "'this process' หมายถึง กระบวนการสังเคราะห์ด้วยแสง (Photosynthesis) ที่กล่าวไว้ในประโยคแรก"
+            },
+            {
+                id: 20,
+                topic: 2,
+                passage: "Penguins are flightless birds that live almost exclusively in the Southern Hemisphere. While <u>they</u> cannot fly through the air, their wings have evolved into powerful flippers for swimming.",
+                question: "The word '<u>they</u>' refers to...",
+                options: [
+                    "A) Southern Hemispheres",
+                    "B) powerful flippers",
+                    "C) swimming birds",
+                    "D) Penguins"
+                ],
+                answer: "D",
+                explanation: "คำสรรพนาม 'they' อ้างอิงประธานพหูพจน์ของประโยคก่อนหน้า คือ 'Penguins'"
+            },
+            {
+                id: 21,
+                topic: 2,
+                passage: "The Cheetah is recognized as the fastest land animal on Earth, capable of reaching speeds up to 120 kilometers per hour in short bursts.",
+                question: "What is the maximum speed a cheetah can reach?",
+                options: [
+                    "A) 120 kilometers per hour",
+                    "B) 100 kilometers per hour",
+                    "C) 150 kilometers per hour",
+                    "D) 80 kilometers per hour"
+                ],
+                answer: "A",
+                explanation: "อ่านหาตัวเลขความเร็ว: '120 kilometers per hour'"
+            },
+            {
+                id: 22,
+                topic: 2,
+                passage: "Maria applied for a scholarship at Tokyo University. <u>This institution</u> is renowned for its cutting-edge engineering research and distinguished faculty.",
+                question: "The phrase '<u>This institution</u>' refers to...",
+                options: [
+                    "A) scholarship",
+                    "B) Tokyo University",
+                    "C) engineering research",
+                    "D) faculty members"
+                ],
+                answer: "B",
+                explanation: "'This institution' (สถาบันแห่งนี้) อ้างอิงถึง 'Tokyo University'"
+            },
+            {
+                id: 23,
+                topic: 2,
+                passage: "In 1928, Alexander Fleming accidentally discovered penicillin when mold contaminated one of his petri dishes. <u>This breakthrough</u> transformed modern medicine by providing the first effective antibiotic.",
+                question: "What does '<u>This breakthrough</u>' refer to?",
+                options: [
+                    "A) The petri dish",
+                    "B) Modern medicine",
+                    "C) The discovery of penicillin",
+                    "D) Bacterial infection"
+                ],
+                answer: "C",
+                explanation: "'This breakthrough' (การค้นพบอันยิ่งใหญ่นี้) หมายถึง การค้นพบยาเพนิซิลลิน"
+            },
+            {
+                id: 24,
+                topic: 2,
+                passage: "Volcanoes erupt when magma rises from beneath the Earth's crust. As <u>it</u> reaches the surface, magma becomes known as lava.",
+                question: "The word '<u>it</u>' refers to...",
+                options: [
+                    "A) Earth's crust",
+                    "B) surface",
+                    "C) volcano",
+                    "D) magma"
+                ],
+                answer: "D",
+                explanation: "'it' แทนคำนามเอกพจน์ที่ไม่ใช่คน นั่นคือ 'magma'"
+            },
+            {
+                id: 25,
+                topic: 2,
+                passage: "The Amazon Rainforest produces approximately 20 percent of the world's oxygen supply, earning it the nickname 'the lungs of the Planet Earth.'",
+                question: "How much of the world's oxygen supply does the Amazon Rainforest produce?",
+                options: [
+                    "A) Approximately 20 percent",
+                    "B) Exactly 50 percent",
+                    "C) Around 10 percent",
+                    "D) More than 75 percent"
+                ],
+                answer: "A",
+                explanation: "อ่านจับรายละเอียดตัวเลขเปอร์เซ็นต์: '20 percent'"
+            },
+
+            // --- TOPIC 3: Context Clues (Q26 - Q40) ---
+            {
+                id: 26,
+                topic: 3,
+                passage: "Unlike her <u>frugal</u> brother who saves every penny, Jessica spends her money lavishly on designer clothing and expensive gadgets.",
+                question: "Based on context clues, what does '<u>frugal</u>' mean?",
+                options: [
+                    "A) Generous",
+                    "B) Economical or careful with money",
+                    "C) Wasteful",
+                    "D) Greedy"
+                ],
+                answer: "B",
+                explanation: "คำว่า 'Unlike' บอกความขัดแย้งกับ Jessica ที่ใช้เงินสุรุ่ยสุร่าย (lavishly) ดังนั้น frugal จึงแปลว่า ประหยัด/ตระหนี่"
+            },
+            {
+                id: 27,
+                topic: 3,
+                passage: "The doctor prescribed an <u>analgesic</u>, a medication designed specifically to relieve severe bodily pain.",
+                question: "Which type of context clue is used to explain '<u>analgesic</u>'?",
+                options: [
+                    "A) Antonym clue",
+                    "B) Comparison clue",
+                    "C) Definition or restatement clue",
+                    "D) Cause and effect clue"
+                ],
+                answer: "C",
+                explanation: "ใช้คำอธิบายหลังเครื่องหมาย Comma (a medication designed specifically to relieve pain) เป็น Definition Clue"
+            },
+            {
+                id: 28,
+                topic: 3,
+                passage: "The detective noticed several <u>conspicuous</u> clues in the room, such as a bright red coat on the white rug and a shattered mirror in plain sight.",
+                question: "What is the closest meaning of '<u>conspicuous</u>'?",
+                options: [
+                    "A) Hidden and tiny",
+                    "B) Dangerous and toxic",
+                    "C) Ancient and dusty",
+                    "D) Easily seen or noticeable"
+                ],
+                answer: "D",
+                explanation: "ตัวอย่างเช่น 'bright red coat on white rug' และ 'in plain sight' แสดงว่า conspicuous หมายถึง มองเห็นได้เด่นชัด"
+            },
+            {
+                id: 29,
+                topic: 3,
+                passage: "Although the summit was <u>treacherous</u> and full of dangerous ice cliffs, the brave climbers successfully reached the top.",
+                question: "What does '<u>treacherous</u>' mean in this sentence?",
+                options: [
+                    "A) Hazardous or dangerous",
+                    "B) Smooth and safe",
+                    "C) Warm and comfortable",
+                    "D) Short and easy"
+                ],
+                answer: "A",
+                explanation: "คำแวดล้อม 'full of dangerous ice cliffs' บ่งบอกว่า treacherous หมายถึง อันตราย/เสี่ยงภัย"
+            },
+            {
+                id: 30,
+                topic: 3,
+                passage: "Arachnids, <u>including spiders, scorpions, and ticks</u>, have eight legs and two main body segments.",
+                question: "Which clue helps you understand the word 'Arachnids'?",
+                options: [
+                    "A) Contrast clue",
+                    "B) Example clue ('including...')",
+                    "C) Cause and effect clue",
+                    "D) Time sequence clue"
+                ],
+                answer: "B",
+                explanation: "สังเกตวลี 'including spiders, scorpions...' เป็น Example Clue (คำระบุยกตัวอย่าง)"
+            },
+            {
+                id: 31,
+                topic: 3,
+                passage: "The climate in the desert is extremely <u>arid</u>; in contrast, the tropical rainforest receives abundant rainfall all year round.",
+                question: "What is the meaning of '<u>arid</u>'?",
+                options: [
+                    "A) Freezing cold",
+                    "B) Humid and wet",
+                    "C) Dry and lacking rain",
+                    "D) Fertile and green"
+                ],
+                answer: "C",
+                explanation: "คำว่า 'in contrast' แสดงความขัดแย้งกับ 'abundant rainfall' (ฝนตกชุก) ดังนั้น arid จึงแปลว่า แห้งแล้ง"
+            },
+            {
+                id: 32,
+                topic: 3,
+                passage: "Because the speaker was so <u>articulate</u> and expressed his thoughts clearly, the entire audience understood the presentation easily.",
+                question: "What does '<u>articulate</u>' mean?",
+                options: [
+                    "A) Shy and quiet",
+                    "B) Confused and nervous",
+                    "C) Rude and aggressive",
+                    "D) Able to speak clearly and expressively"
+                ],
+                answer: "D",
+                explanation: "เพราะคำว่า 'expressed his thoughts clearly' แสดงเหตุผลที่ทำให้ articulate แปลว่า พูดจาชัดเจนฉะฉาน"
+            },
+            {
+                id: 33,
+                topic: 3,
+                passage: "The flood waters began to <u>recede</u>, so the residents were finally able to return to their dried homes.",
+                question: "The word '<u>recede</u>' most nearly means...",
+                options: [
+                    "A) Move back or withdraw",
+                    "B) Rise higher quickly",
+                    "C) Freeze into solid ice",
+                    "D) Turn dark red"
+                ],
+                answer: "A",
+                explanation: "บริบทชาวบ้านกลับบ้านที่แห้งแล้วได้ แสดงว่าระดับน้ำท่วมเริ่ม 'ลดลง/ถอยกลับ' (move back)"
+            },
+            {
+                id: 34,
+                topic: 3,
+                passage: "The manager was highly <u>benevolent</u>; for example, he always gave generous bonuses and paid time off to employees in need.",
+                question: "What does '<u>benevolent</u>' mean?",
+                options: [
+                    "A) Strict and cruel",
+                    "B) Kind and generous",
+                    "C) Lazy and inactive",
+                    "D) Forgetful and careless"
+                ],
+                answer: "B",
+                explanation: "ตัวอย่างการให้โบนัสและวันลาพักผ่อน บ่งบอกว่า benevolent แปลว่า ใจดี/มีเมตตา"
+            },
+            {
+                id: 35,
+                topic: 3,
+                passage: "The old wooden bridge was extremely <u>fragile</u>, so it broke immediately when the heavy truck tried to cross it.",
+                question: "What does '<u>fragile</u>' mean?",
+                options: [
+                    "A) Sturdy and strong",
+                    "B) Wide and spacious",
+                    "C) Easily broken or delicate",
+                    "D) Brand new"
+                ],
+                answer: "C",
+                explanation: "บริบทว่าสะพานพังทันทีเมื่อรถบรรทุกแล่นผ่าน แสดงว่า fragile แปลว่า เปราะบาง/พังง่าย"
+            },
+            {
+                id: 36,
+                topic: 3,
+                passage: "While some students were <u>lethargic</u> and had low energy on Monday morning, Ben was full of enthusiasm and vigor.",
+                question: "What is an antonym (opposite meaning) for '<u>lethargic</u>' mentioned in the text?",
+                options: [
+                    "A) Tired",
+                    "B) Sleepy",
+                    "C) Lazy",
+                    "D) Full of enthusiasm and vigor"
+                ],
+                answer: "D",
+                explanation: "คำว่า 'While' เชื่อมความขัดแย้ง ความหมายตรงข้ามกับ lethargic (ซบเซา) คือ 'full of enthusiasm and vigor'"
+            },
+            {
+                id: 37,
+                topic: 3,
+                passage: "Her explanation was completely <u>ambiguous</u>, leaving everyone confused about what to do next.",
+                question: "What does '<u>ambiguous</u>' mean?",
+                options: [
+                    "A) Unclear or having double meanings",
+                    "B) Very short and simple",
+                    "C) Written in English",
+                    "D) Extremely inspiring"
+                ],
+                answer: "A",
+                explanation: "ผลลัพธ์คือทุกคน 'confused' (สับสน) แสดงว่าคำอธิบายนั้น 'ก้ำกวม/ไม่ชัดเจน' (unclear)"
+            },
+            {
+                id: 38,
+                topic: 3,
+                passage: "The scientists attempted to <u>replicate</u> the experiment under identical conditions to verify the initial findings.",
+                question: "The word '<u>replicate</u>' is closest in meaning to...",
+                options: [
+                    "A) Cancel or destroy",
+                    "B) Duplicate or copy",
+                    "C) Ignore or forget",
+                    "D) Hide or conceal"
+                ],
+                answer: "B",
+                explanation: "การทำทดลองภายใต้เงื่อนไขเดียวกันเพื่อตรวจสอบผล คือการ 'ทำซ้ำ/ลอกแบบ' (duplicate)"
+            },
+            {
+                id: 39,
+                topic: 3,
+                passage: "After walking through the desert for six hours without water, the lost hikers were completely <u>parched</u>.",
+                question: "What does '<u>parched</u>' mean?",
+                options: [
+                    "A) Energetic",
+                    "B) Soaked with rain",
+                    "C) Extremely thirsty or dry",
+                    "D) Satisfied and full"
+                ],
+                answer: "C",
+                explanation: "เดินทะเลทราย 6 ชั่วโมงโดยไม่มีน้ำ แสดงว่า 'กระหายน้ำอย่างมาก' (extremely thirsty)"
+            },
+            {
+                id: 40,
+                topic: 3,
+                passage: "The CEO decided to <u>terminate</u> the project because it was losing money rapidly every month.",
+                question: "The word '<u>terminate</u>' means...",
+                options: [
+                    "A) Start or begin",
+                    "B) Expand or enlarge",
+                    "C) Praise or reward",
+                    "D) End or bring to a close"
+                ],
+                answer: "D",
+                explanation: "เนื่องจากโครงการขาดทุนอย่างรวดเร็ว ประธานจึงสั่ง 'ยุติ/ยุติการทำ' (end or bring to a close)"
+            }
+        ];
+
+        // USER EXAM STATE
+        let studentProfile = {
+            name: '',
+            class: '',
+            no: '',
+            startTime: null,
+            submitted: false
+        };
+        let studentAnswers = {};
+
+        // INITIALIZATION ON WINDOW LOAD
+        window.onload = function() {
+            checkExistingSubmission();
+        };
+
+        // NAVIGATION TAB SWITCHER
+        function switchTab(tabName) {
+            const summaryTab = document.getElementById('summaryTab');
+            const examTab = document.getElementById('examTab');
+            const navSummaryBtn = document.getElementById('navSummaryBtn');
+            const navExamBtn = document.getElementById('navExamBtn');
+
+            if (tabName === 'summary') {
+                summaryTab.classList.remove('hidden');
+                examTab.classList.add('hidden');
+                navSummaryBtn.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 bg-white text-tun-blue shadow";
+                navExamBtn.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 hover:bg-white/20 text-white";
+            } else if (tabName === 'exam') {
+                summaryTab.classList.add('hidden');
+                examTab.classList.remove('hidden');
+                navSummaryBtn.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 hover:bg-white/20 text-white";
+                navExamBtn.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 bg-white text-tun-blue shadow";
+            }
+        }
+
+        // START EXAM FORM HANDLER
+        function startExam(e) {
+            e.preventDefault();
+            const name = document.getElementById('stdName').value.trim();
+            const cls = document.getElementById('stdClass').value;
+            const no = document.getElementById('stdNo').value.trim();
+
+            if (!name || !cls || !no) {
+                alert('กรุณากรอกข้อมูล ชื่อ-นามสกุล ชั้น และเลขที่ ให้ครบถ้วน');
+                return;
+            }
+
+            studentProfile.name = name;
+            studentProfile.class = cls;
+            studentProfile.no = no;
+            studentProfile.startTime = new Date();
+
+            document.getElementById('displayStdInfo').textContent = `${name} (${cls} เลขที่ ${no})`;
+            document.getElementById('studentInfoCard').classList.add('hidden');
+            document.getElementById('examContainer').classList.remove('hidden');
+
+            renderQuestions();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // RENDER 40 QUESTIONS
+        function renderQuestions() {
+            const container = document.getElementById('questionsList');
+            container.innerHTML = '';
+
+            questionsData.forEach((q, index) => {
+                let topicBadge = '';
+                if (q.topic === 1) {
+                    topicBadge = '<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800"><i class="fa-solid fa-bookmark mr-1"></i> เรื่องที่ 1: Topic, Main Idea & Supporting Detail</span>';
+                } else if (q.topic === 2) {
+                    topicBadge = '<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800"><i class="fa-solid fa-magnifying-glass mr-1"></i> เรื่องที่ 2: Detail & Reference</span>';
+                } else {
+                    topicBadge = '<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-800"><i class="fa-solid fa-lightbulb mr-1"></i> เรื่องที่ 3: Context Clues</span>';
+                }
+
+                const card = document.createElement('div');
+                card.className = "bg-white rounded-2xl p-6 border border-slate-200 card-shadow space-y-4";
+                card.id = `qCard_${q.id}`;
+
+                card.innerHTML = `
+                    <div class="flex flex-wrap justify-between items-center gap-2 border-b border-slate-100 pb-3">
+                        <span class="text-base font-bold text-slate-800">ข้อที่ ${q.id} / 40</span>
+                        ${topicBadge}
+                    </div>
+
+                    ${q.passage ? `<div class="bg-slate-50 p-4 rounded-xl border-l-4 border-tun-blue font-serif italic text-slate-700 text-sm leading-relaxed">${q.passage}</div>` : ''}
+
+                    <div class="font-semibold text-slate-800 text-sm sm:text-base">${q.question}</div>
+
+                    <div class="grid sm:grid-cols-2 gap-3 pt-2">
+                        ${q.options.map((opt, optIdx) => {
+                            const letter = String.fromCharCode(65 + optIdx); // A, B, C, D
+                            return `
+                                <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition text-sm">
+                                    <input type="radio" name="q_${q.id}" value="${letter}" onchange="selectAnswer(${q.id}, '${letter}')" class="mt-1 text-tun-blue focus:ring-blue-500">
+                                    <span class="text-slate-700 font-medium">${opt}</span>
+                                </label>
+                            `;
+                        }).join('')}
+                    </div>
+                `;
+
+                container.appendChild(card);
+            });
+        }
+
+        // RECORD SELECTED ANSWER
+        function selectAnswer(qId, selectedLetter) {
+            studentAnswers[qId] = selectedLetter;
+            const count = Object.keys(studentAnswers).length;
+            document.getElementById('answeredCount').textContent = count;
+        }
+
+        // CONFIRM & SUBMIT EXAM
+        function confirmSubmitExam() {
+            const answeredCount = Object.keys(studentAnswers).length;
+            if (answeredCount < 40) {
+                const unanswered = 40 - answeredCount;
+                if (!confirm(`คุณยังตอบข้อสอบไม่ครบ (เหลืออีก ${unanswered} ข้อ)\nคุณแน่ใจหรือว่าต้องการส่งข้อสอบเลย?`)) {
+                    return;
+                }
+            } else {
+                if (!confirm("คุณยืนยันที่จะส่งข้อสอบกลางภาคหรือไม่? เมื่อส่งแล้วจะไม่สามารถแก้ไขคำตอบได้")) {
+                    return;
+                }
+            }
+
+            processExamResults();
+        }
+
+        // PROCESS RESULTS & SHOW CERTIFICATE
+        function processExamResults() {
+            let totalScore = 0;
+            let topic1Score = 0; // 12
+            let topic2Score = 0; // 13
+            let topic3Score = 0; // 15
+
+            questionsData.forEach(q => {
+                const userAns = studentAnswers[q.id];
+                if (userAns === q.answer) {
+                    totalScore++;
+                    if (q.topic === 1) topic1Score++;
+                    if (q.topic === 2) topic2Score++;
+                    if (q.topic === 3) topic3Score++;
+                }
+            });
+
+            // Save state in memory / localStorage for single attempt
+            const resultData = {
+                profile: studentProfile,
+                score: totalScore,
+                topic1: topic1Score,
+                topic2: topic2Score,
+                topic3: topic3Score,
+                answers: studentAnswers,
+                timestamp: new Date().toLocaleString('th-TH'),
+                token: 'TUN-M4-' + Math.floor(100000 + Math.random() * 900000)
+            };
+
+            try {
+                localStorage.setItem('tun_reading_m4_exam', JSON.stringify(resultData));
+            } catch (err) {
+                console.log('LocalStorage error:', err);
+            }
+
+            displayResultCard(resultData);
+        }
+
+        // DISPLAY CERTIFICATE / RESULT CARD
+        function displayResultCard(data) {
+            document.getElementById('examContainer').classList.add('hidden');
+            document.getElementById('studentInfoCard').classList.add('hidden');
+            const scoreCard = document.getElementById('scoreResultCard');
+            scoreCard.classList.remove('hidden');
+
+            document.getElementById('resName').textContent = data.profile.name;
+            document.getElementById('resClass').textContent = data.profile.class;
+            document.getElementById('resNo').textContent = data.profile.no;
+            document.getElementById('resTime').textContent = data.timestamp;
+            document.getElementById('resToken').textContent = data.token;
+
+            document.getElementById('resTotalScore').textContent = data.score;
+            document.getElementById('resTopic1').textContent = `${data.topic1} / 12`;
+            document.getElementById('resTopic2').textContent = `${data.topic2} / 13`;
+            document.getElementById('resTopic3').textContent = `${data.topic3} / 15`;
+
+            const badge = document.getElementById('resBadge');
+            const percent = (data.score / 40) * 100;
+            if (percent >= 50) {
+                badge.className = "inline-block px-4 py-1.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300";
+                badge.innerHTML = `<i class="fa-solid fa-circle-check mr-1"></i> ผ่านเกณฑ์การประเมิน (${percent.toFixed(0)}%)`;
+            } else {
+                badge.className = "inline-block px-4 py-1.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800 border border-rose-300";
+                badge.innerHTML = `<i class="fa-solid fa-circle-exclamation mr-1"></i> ควรปรับปรุงเพิ่มเติม (${percent.toFixed(0)}%)`;
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // CHECK IF ALREADY SUBMITTED
+        function checkExistingSubmission() {
+            try {
+                const saved = localStorage.getItem('tun_reading_m4_exam');
+                if (saved) {
+                    const data = JSON.parse(saved);
+                    if (data && data.score !== undefined) {
+                        displayResultCard(data);
+                    }
+                }
+            } catch (e) {
+                console.log(e);
+            }
+        }
+
+        // TEACHER MODAL & AUTH
+        function openTeacherModal() {
+            document.getElementById('teacherModal').classList.remove('hidden');
+            if (isTeacherLoggedIn) {
+                document.getElementById('teacherAuthForm').classList.add('hidden');
+                document.getElementById('teacherPanel').classList.remove('hidden');
+                renderTeacherKey();
+            } else {
+                document.getElementById('teacherAuthForm').classList.remove('hidden');
+                document.getElementById('teacherPanel').classList.add('hidden');
+            }
+        }
+
+        function closeTeacherModal() {
+            document.getElementById('teacherModal').classList.add('hidden');
+        }
+
+        function verifyTeacherCode(e) {
+            e.preventDefault();
+            const input = document.getElementById('teacherCodeInput').value.trim();
+            if (input === TEACHER_PASSCODE) {
+                isTeacherLoggedIn = true;
+                document.getElementById('teacherAuthForm').classList.add('hidden');
+                document.getElementById('teacherPanel').classList.remove('hidden');
+                renderTeacherKey();
+            } else {
+                alert('รหัสผ่านไม่ถูกต้อง! กรุณาลองใหม่อีกครั้ง');
+            }
+        }
+
+        // RENDER ANSWER KEY FOR TEACHER (198020)
+        function renderTeacherKey() {
+            const container = document.getElementById('teacherAnswerKeyContent');
+            container.innerHTML = '';
+
+            questionsData.forEach(q => {
+                const item = document.createElement('div');
+                item.className = "p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2";
+                
+                item.innerHTML = `
+                    <div class="flex justify-between items-center font-bold text-slate-800">
+                        <span>ข้อที่ ${q.id}. ${q.question}</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-black bg-emerald-600 text-white">เฉลย ${q.answer}</span>
+                    </div>
+                    <div class="text-xs text-slate-600"><strong>ตัวเลือก:</strong> ${q.options.join(' | ')}</div>
+                    <div class="text-xs bg-amber-50 text-amber-900 p-2.5 rounded-lg border border-amber-200">
+                        <strong><i class="fa-solid fa-lightbulb"></i> เหตุผลเฉลย:</strong> ${q.explanation}
+                    </div>
+                `;
+
+                container.appendChild(item);
+            });
+        }
+
+        // RESET EXAM FOR STUDENT (TEACHER ACTION)
+        function resetExamForStudent() {
+            if (confirm("คุณแน่ใจหรือว่าต้องการรีเซ็ตและปลดล็อกข้อสอบสำหรับเครื่องนี้?")) {
+                try {
+                    localStorage.removeItem('tun_reading_m4_exam');
+                } catch(e){}
+                location.reload();
+            }
+        }
+    </script>
+</body>
+</html>
